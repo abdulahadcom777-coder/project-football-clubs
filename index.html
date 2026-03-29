@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Football Kits</title>
+    <!-- Modern Typeface -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <nav class="navbar glass">
+        <div class="logo">
+            <i class="fa-solid fa-futbol"></i> <span>E-Kits</span>
+        </div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-target="clubs"><i class="fa-solid fa-shield-halved"></i> Klublar</button>
+            <button class="nav-btn" data-target="nationals"><i class="fa-solid fa-earth-americas"></i> Terma Jamoalar</button>
+            <button class="nav-btn" data-target="settings"><i class="fa-solid fa-gear"></i> Sozlamalar</button>
+        </div>
+        <div class="nav-actions">
+            <!-- Theme Toggle -->
+            <button id="theme-toggle" class="icon-btn theme-btn">
+                <i class="fa-solid fa-sun sun-icon"></i>
+                <i class="fa-solid fa-moon moon-icon"></i>
+            </button>
+            <!-- Cart Icon -->
+            <button id="cart-nav-btn" class="icon-btn cart-btn-nav" data-target="cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-badge" class="badge">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <!-- Klublar Section -->
+        <section id="clubs" class="page-section active">
+            <div class="section-header">
+                <h1 class="page-title">Jahon Klublari Formalari</h1>
+                <p>Eng zo'r jamoalarning original formalari</p>
+            </div>
+            <div class="products-grid" id="clubs-grid">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </section>
+
+        <!-- Terma Jamoalar Section -->
+        <section id="nationals" class="page-section">
+            <div class="section-header">
+                <h1 class="page-title">Jahon Terma Jamoalari</h1>
+                <p>O'z vataningizni yoki sevimli jamoangizni qo'llab quvvatlang</p>
+            </div>
+            <div class="products-grid" id="nationals-grid">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </section>
+
+        <!-- Cart & Checkout Section -->
+        <section id="cart" class="page-section">
+            <div class="section-header">
+                <h1 class="page-title">Savatcha va To'lov</h1>
+            </div>
+            
+            <div class="cart-layout">
+                <div class="cart-items glass" id="cart-items-container">
+                    <!-- JS orqali to'ldiriladi -->
+                    <div class="empty-cart-msg">Savatingiz hozircha bo'sh...</div>
+                </div>
+
+                <div class="checkout-panel glass">
+                    <h2>Buyurtma xulosasi</h2>
+                    
+                    <div class="price-summary">
+                        <div class="price-row">
+                            <span>Jami tovarlar:</span>
+                            <span id="total-count">0 ta</span>
+                        </div>
+                        <div class="price-row total-row">
+                            <span>Jami to'lov:</span>
+                            <span class="total-price">$<span id="total-price">0.00</span></span>
+                        </div>
+                    </div>
+
+                    <div class="payment-form">
+                        <h3><i class="fa-regular fa-credit-card"></i> Karta Raqami</h3>
+                        <div class="input-box">
+                            <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19">
+                            <i class="fa-brands fa-cc-visa"></i>
+                        </div>
+                        
+                        <div class="card-details-row">
+                            <div class="input-box half">
+                                <label>Amal Qilish muddati</label>
+                                <input type="text" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="input-box half">
+                                <label>CVV</label>
+                                <input type="password" placeholder="***" maxlength="3">
+                            </div>
+                        </div>
+
+                        <button class="btn-primary buy-btn" id="pay-btn">
+                            <i class="fa-solid fa-lock"></i> Xarid qilish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section id="settings" class="page-section">
+            <div class="section-header">
+                <h1 class="page-title">Sozlamalar</h1>
+            </div>
+            <div class="settings-container glass">
+                <div class="setting-group">
+                    <h3>Umumiy paramaterlar</h3>
+                    <div class="setting-item">
+                        <span>Valyuta (Hozircha faqat USD)</span>
+                        <select disabled>
+                            <option>USD ($)</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <span>Animatsiyalarni o'chirish</span>
+                        <label class="switch">
+                            <input type="checkbox" id="reduce-animations">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Maxfiylik (Local Storage tozalash)</span>
+                        <button class="btn-danger" id="clear-data-btn">Barcha ma'lumotlarni o'chirish</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Ajoyib!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
